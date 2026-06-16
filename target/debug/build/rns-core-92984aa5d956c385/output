@@ -1,0 +1,3 @@
+cargo:rerun-if-changed=../.git/HEAD
+cargo:rerun-if-changed=../.git/refs
+cargo:rustc-env=FULL_VERSION=0.1.-
